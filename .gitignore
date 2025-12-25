@@ -1,0 +1,14 @@
+# Ignore large baseline data used by GAIN (not needed for code release)
+MoreBaselines/GAIN-master/GAIN-master/data/
+# Ignore large baseline data used by GAIN and GRAPE (not needed for code release)
+MoreBaselines/GAIN-master/GAIN-master/data/
+MoreBaselines/GRAPE-master/GRAPE-master/models/uci/raw_data/
+MoreBaselines/GRAPE-master/GRAPE-master/uci/raw_data/
+
+# Ignore large Douban/Yahoo data files in root data folder
+data/Douban.txt
+data/Douban_mask_train.txt
+data/Douban_mask_test.txt
+data/Yahoo.txt
+data/Yahoo_mask_train.txt
+data/Yahoo_mask_test.txt
